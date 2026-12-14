@@ -37,4 +37,4 @@ for s in 0 1 2; do SEED=$s python3 run.py; done
 python3 make_report.py
 ```
 
-Needs numpy, scikit-learn and matplotlib. Takes under a minute.
+Install with `pip install -r requirements.txt`. Takes under a minute to run.
