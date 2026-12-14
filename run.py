@@ -19,8 +19,8 @@ from predict import features, MODELS, H
 CAP = 4.0                       # cores per server
 P_IDLE, P_MAX = 100.0, 200.0    # watts per server
 STEP_H = 5 / 60                 # hours per step
-FIXED = [0.0, 0.1, 0.2, 0.3, 0.5, 0.75, 1.0, 1.5, 2.0, 3.0]
-QUANT = [0.8, 0.9, 0.95, 0.98, 0.99, 0.995, 0.999]
+FIXED = [round(0.05 * i, 2) for i in range(0, 61)]   # 0% to 300% in 5% steps
+QUANT = [0.8, 0.85, 0.9, 0.93, 0.95, 0.96, 0.97, 0.98, 0.985, 0.99, 0.995, 0.999]
 TARGET = 1.0                    # % of 5-minute steps allowed to violate the SLA
 
 
